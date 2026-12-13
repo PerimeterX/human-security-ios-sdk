@@ -4,7 +4,7 @@ HUMAN is a cybersecurity company that protects organizations by disrupting digit
 
 ## CocoaPods
 
-CocoaPods is deprecated. The last HUMAN version on Trunk is 5.3.3 (26 Nov 2026). New versions ship with [Swift Package Manager](https://github.com/PerimeterX/human-security-ios-sdk-spm) and the XCFramework on the [GitHub Release](https://github.com/PerimeterX/human-security-ios-sdk/releases).
+CocoaPods publishing stops for new versions. 5.3.3 is the last version published to Trunk (26 Nov 2026). Versions already on Trunk, including 5.3.3 and earlier, keep resolving. New versions install with [Swift Package Manager](https://github.com/PerimeterX/human-security-ios-sdk-spm) and the XCFramework on the [GitHub Release](https://github.com/PerimeterX/human-security-ios-sdk/releases).
 
 ## Integration with the SDK
 
