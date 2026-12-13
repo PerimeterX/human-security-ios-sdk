@@ -12,4 +12,4 @@ The SDK works by constantly profiling and evaluating device behavior to ensure t
 
 This process is complex and detailed yet only requires initialization to manage a set of secure HTTP headers which are added to all HTTP and HTTPS requests made by the mobile application to the origin server. These HTTP headers are refreshed on a regular basis by the SDK as it is profiling the end-user’s mobile device.
 
-The full documentation can be found [here](https://docs.humansecurity.com/applications/integration-guide).
+The full documentation can be found [here](https://docs.humansecurity.com/applications/sdk/v5/getting-started).
